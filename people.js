@@ -146,7 +146,7 @@ const people = [
     "name": "Angelika",
     "ko": "안젤리카",
     "displayName": "Angelika 안젤리카",
-    "note": "마리안의 친언니, 미숙아로 태어나 인큐베이터에 있었던 아기의 엄마, <span class=\"timestamp\"> 2024.03.02 51:22</span>",
+    "note": "마리안의 둘째 언니이며 집에서 부르는 이름은 라라이, 미숙아로 태어나 인큐베이터에 있었던 아기의 엄마, <span class=\"timestamp\"> 2024.03.02 51:22</span>, <span class=\"timestamp\"> 2026.11.28 1:28:21</span>",
     "image": "Angelika.jpg",
     "gallery": []
   },
