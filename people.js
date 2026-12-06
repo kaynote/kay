@@ -2792,7 +2792,7 @@ const people = [
     "name": "Zia",
     "ko": "씨아",
     "displayName": "Zia 씨아",
-    "note": "에이시의 사촌 동생이자 샨텔의 베스트 프렌드, <span class=\"timestamp\"> 2026.09.26 2부 38:40</span>, <span class=\"timestamp\"> 2026.10.04 01:05</span>, <span class=\"timestamp\"> 2026.11.22 37:15</span>",
+    "note": "에이시의 사촌 여동생이자 샨텔의 베스트 프렌드, <span class=\"timestamp\"> 2026.09.26 2부 38:40</span>, <span class=\"timestamp\"> 2026.10.04 01:05</span>, <span class=\"timestamp\"> 2026.11.22 37:15</span>, 생일은 12월 6일, <span class=\"timestamp\"> 2026.12.06 36:31</span>",
     "image": "Zia.jpg",
     "gallery": []
   },
