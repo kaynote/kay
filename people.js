@@ -902,7 +902,7 @@ const people = [
     "name": "Imelda B. Castillano",
     "ko": "이멜다 B. 카스틸라노",
     "displayName": "Imelda B. Castillano 이멜다 B. 카스틸라노",
-    "note": "자라의 외할머니, <span class=\"timestamp\"> 2026.12.20 23:44</span>",
+    "note": "1967년 10월 7일생인 자라의 외할머니로 2026년 12월 18일 갑자기 사망, <span class=\"timestamp\"> 2026.12.20 23:44</span>, <span class=\"timestamp\"> 2026.12.20 28:07</span>",
     "image": "Imelda B. Castillano.jpg",
     "gallery": []
   },
