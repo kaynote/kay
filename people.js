@@ -614,7 +614,7 @@ const people = [
     "name": "Coleen N. mora",
     "ko": "콜린 N. 모라",
     "displayName": "Coleen N. mora 콜린 N. 모라",
-    "note": "니콜의 첫째 여동생, <span class=\"timestamp\"> 2026.02.15 48:13</span>, 생일은 1월 6일, <span class=\"timestamp\"> 2026.06.07 48:25</span>",
+    "note": "니콜의 첫째 여동생, <span class=\"timestamp\"> 2026.02.15 48:13</span>, 생일은 1월 6일, <span class=\"timestamp\"> 2026.06.07 48:25</span>, 2026년 기준 초6, <span class=\"timestamp\"> 2026.12.26 49:56</span>",
     "image": "Coleen N. mora.jpg",
     "gallery": []
   },
